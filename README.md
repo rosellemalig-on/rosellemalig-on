@@ -1,4 +1,4 @@
-# Hi 👋, I'm Roselle
+# Hi 👋, I'm Roselle Marie Malig-on
 
 ### 🎓 BS Information Technology Student at CIT-U
 
