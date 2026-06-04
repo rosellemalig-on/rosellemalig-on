@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi 👋, I'm Roselle
 
-<!--
-**rosellemalig-on/rosellemalig-on** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 BS Information Technology Student at CIT-U
 
-Here are some ideas to get you started:
+> still learning, still building.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+- 🎓 BSIT Student at Cebu Institute of Technology - University (CIT-U)
+
+### Familiar With
+
+## 🛠️ Languages & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,kotlin,androidstudio,git,github,figma,vscode" />
+</p>
